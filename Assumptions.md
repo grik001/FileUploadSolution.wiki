@@ -1,4 +1,4 @@
-# FileUpload User Requirements
+# FileUpload Assumptions
 
 User requested application to be built using .net technologies. Using html5 & jquery for the front end. The database is not required for the prototype. The application will be split in multiple projects to allow separation of concern. The testing will be done using Visual Studio 
 
