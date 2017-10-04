@@ -32,6 +32,9 @@ Extras:
 * Redis Cache Integration : 2hrs
 * Logging Helpers: 1hrs
 * Logging Integration: 1hrs
+* Azure Blob Storage: 2hrs
+* Azure Release : 2hrs
+* Azure RabbitMQ Setup: 2hrs
 
 Testing:
 * Mocking Framework Setup: 3hrs
